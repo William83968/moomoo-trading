@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables (contains API keys)
+.env
+.env.local
+.env.*.local
+
+# Model outputs and logs (regenerated at runtime)
+outputs/
+*.pkl
+*.pickle
+
+# Moomoo SDK internals (if cloned locally)
+moomoo/
+
+# Moomoo API documentation (large file, not needed in repo)
+moomoo-API-Doc-en-Python.md
+
+# Trading state (should not be shared)
+PAUSE_TRADING
+
+# Logs
+*.log
+logs/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Cursor/Editor specific
+.cursor/

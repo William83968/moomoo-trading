@@ -1,0 +1,37 @@
+diff --git a/trading_crew.py b/trading_crew.py
+--- a/trading_crew.py
++++ b/trading_crew.py
+@@ -1,6 +1,7 @@
+ from __future__ import annotations
+ 
+ import argparse
++import traceback
+ import json
+ import os
+ import re
+@@ -479,8 +480,24 @@
+     print(f"[crew] apply complete. proposals_applied={applied}")
+     return 0
+ 
+ 
+ def main() -> int:
+-    args = _build_parser().parse_args()
+-    if args.mode == "propose":
+-        return run_propose_mode(args)
+-    return run_apply_mode(args)
++    try:
++        args = _build_parser().parse_args()
++        if args.mode == "propose":
++            return run_propose_mode(args)
++        return run_apply_mode(args)
++    except KeyboardInterrupt:
++        print("[crew][error] interrupted by user")
++        return 130
++    except Exception as exc:
++        print(f"[crew][error] {type(exc).__name__}: {exc}")
++        print(traceback.format_exc())
++        return 1
+ 
+ 
+ if __name__ == "__main__":
+     raise SystemExit(main())

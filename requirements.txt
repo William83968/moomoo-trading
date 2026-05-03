@@ -1,0 +1,17 @@
+# Core dependencies for HMM Aggressiveness Trading System
+pandas>=1.5.0
+numpy>=1.21.0
+scipy>=1.9.0
+yfinance>=0.2.0
+moomoo
+pytz>=2023.0
+
+# HMM model
+hmmlearn>=0.3.0
+
+# Progress bars
+tqdm>=4.64.0
+
+# CrewAI dependencies (optional)
+crewai>=0.1.0
+python-dotenv>=1.0.0
